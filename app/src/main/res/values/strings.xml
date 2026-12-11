@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">QuizCraft</string>
+
+    <!-- Ecrã Principal -->
+    <string name="str_dashboard_title">Os Meus Quizzes</string>
+    <string name="str_fab_add_quiz">Adicionar Quiz</string>
+
+    <!-- Menu -->
+    <string name="str_menu_exit">Sair</string>
+
+    <!-- Ecrãs de Edição -->
+    <string name="str_hint_title">Título do Quiz</string>
+    <string name="str_hint_desc">Descrição</string>
+    <string name="str_hint_cat">Categoria (ex: História)</string>
+    <string name="str_btn_save">Guardar</string>
+    <string name="str_hint_statement">Enunciado da pergunta</string>
+    <string name="str_hint_opt_a">Opção A</string>
+    <string name="str_hint_opt_b">Opção B</string>
+    <string name="str_hint_opt_c">Opção C</string>
+    <string name="str_hint_opt_d">Opção D</string>
+    <string name="str_label_correct">Qual é a resposta correta?</string>
+
+    <!-- Ecrã de Jogo e Resultados -->
+    <string name="str_questions_title">Perguntas</string>
+    <string name="str_btn_play">Jogar</string>
+    <string name="str_btn_history">Histórico</string>
+    <string name="str_result_title">Resultado Final</string>
+    <string name="str_btn_back">Voltar ao Início</string>
+
+    <!-- Mensagens de Feedback (Utilizadas no Java) -->
+    <string name="str_error_load">Erro ao carregar o ecrã.</string>
+    <string name="str_error_empty_fields">Preenche todos os campos!</string>
+    <string name="str_error_no_questions">Este quiz não tem perguntas!</string>
+    <string name="str_correct">Correto! ✔</string>
+    <string name="str_wrong">Errado!</string>
+    <string name="str_time_up">Tempo esgotado! ⏰</string>
+    <string name="str_delete_confirm_title">Apagar</string>
+    <string name="str_delete_quiz_msg">Tens a certeza que queres apagar este quiz?</string>
+    <string name="str_delete_q_msg">Tens a certeza que queres apagar esta pergunta?</string>
+    <string name="str_yes">Sim, apagar</string>
+    <string name="str_cancel">Cancelar</string>
+</resources>
