@@ -3,6 +3,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
+    android:fitsSystemWindows="true"
     android:padding="16dp">
 
     <EditText
@@ -30,6 +31,8 @@
         android:id="@+id/idBtnSave"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:backgroundTint="@color/purple_200"
+        android:textColor="@color/black"
         android:layout_marginTop="16dp"
         android:text="Guardar Quiz" />
 
