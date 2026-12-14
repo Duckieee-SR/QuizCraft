@@ -44,6 +44,11 @@ public class MainActivity extends AppCompatActivity {
         mLvQuizzes   = findViewById(R.id.idLvQuizzes);
         mFabAdd      = findViewById(R.id.idFabAdd);
 
+        android.content.SharedPreferences prefs = getSharedPreferences("QuizCraftPrefs", MODE_PRIVATE);
+        String lang = prefs.getString("app_lang", "pt");
+        androidx.appcompat.app.AppCompatDelegate.setApplicationLocales(
+                androidx.core.os.LocaleListCompat.forLanguageTags(lang));
+
         Object[] aRelevant = {mTvDashboard, mLvQuizzes, mFabAdd};
         boolean bOK = mUtil.bQualityControlPass(aRelevant, "Erro ao carregar ecrã");
 
@@ -94,7 +99,7 @@ public class MainActivity extends AppCompatActivity {
         mQuizzes.clear();
         mQuizzes.addAll(mQuizDB.selectAllQuizzes());
         mAd.notifyDataSetChanged();
-        mTvDashboard.setText("Os meus Quizzes (" + mQuizzes.size() + ")");
+        mTvDashboard.setText(getString(R.string.str_dashboard_title) + " (" + mQuizzes.size() + ")");
     }
 
     @Override
@@ -126,6 +131,20 @@ public class MainActivity extends AppCompatActivity {
 
             mUtil.fb(novo ? getString(R.string.str_timer_on)
                     : getString(R.string.str_timer_off));
+            return true;
+        }
+        if (item.getItemId() == R.id.action_toggle_language) {
+            android.content.SharedPreferences prefs = getSharedPreferences("QuizCraftPrefs", MODE_PRIVATE);
+            String current = prefs.getString("app_lang", "pt");
+            String next = current.equals("pt") ? "en" : "pt";
+            prefs.edit().putString("app_lang", next).apply();
+
+            androidx.appcompat.app.AppCompatDelegate.setApplicationLocales(
+                    androidx.core.os.LocaleListCompat.forLanguageTags(next));
+
+            mUtil.fb(next.equals("pt") ? getString(R.string.str_lang_pt)
+                    : getString(R.string.str_lang_en));
+            recreate(); // garante que o menu/ecrã atualiza de imediato
             return true;
         }
         return super.onOptionsItemSelected(item);

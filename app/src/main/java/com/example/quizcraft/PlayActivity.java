@@ -97,7 +97,7 @@ public class PlayActivity extends AppCompatActivity {
         resetButtonColors();
 
         Question q = mQuestions.get(mIndex);
-        mTvProgress.setText("Pergunta " + (mIndex + 1) + " de " + mQuestions.size() + " | Score: " + mScore);
+        mTvProgress.setText(getString(R.string.str_progress_format, mIndex + 1, mQuestions.size(), mScore));
         mTvStatement.setText(q.getStatement());
 
         mBtnA.setText(q.getOptionA());

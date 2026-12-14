@@ -14,41 +14,41 @@
             android:id="@+id/idEtStatement"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Enunciado da pergunta"
+            android:hint="@string/str_hint_statement"
             android:inputType="textMultiLine" />
 
         <EditText
             android:id="@+id/idEtA"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Opção A"
+            android:hint="@string/str_hint_opt_a"
             android:inputType="text" />
 
         <EditText
             android:id="@+id/idEtB"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Opção B"
+            android:hint="@string/str_hint_opt_b"
             android:inputType="text" />
 
         <EditText
             android:id="@+id/idEtC"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Opção C"
+            android:hint="@string/str_hint_opt_c"
             android:inputType="text" />
 
         <EditText
             android:id="@+id/idEtD"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Opção D"
+            android:hint="@string/str_hint_opt_d"
             android:inputType="text" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Qual é a resposta correta?"
+            android:text="@string/str_label_correct"
             android:paddingTop="12dp" />
 
         <RadioGroup
@@ -70,7 +70,7 @@
             android:layout_marginTop="16dp"
             android:backgroundTint="@color/purple_200"
             android:textColor="@color/black"
-            android:text="Guardar Pergunta" />
+            android:text="@string/str_btn_save_q" />
 
     </LinearLayout>
 </ScrollView>

@@ -22,7 +22,7 @@
         android:id="@+id/idTvTimer"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="15s"
+        android:text="str_timer_initial"
         android:textColor="@color/wrong_red"
         android:textSize="18sp"
         android:textStyle="bold"

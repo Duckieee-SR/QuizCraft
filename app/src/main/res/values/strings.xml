@@ -1,49 +1,66 @@
 <resources>
     <string name="app_name">QuizCraft</string>
 
-    <!-- Ecrã Principal -->
-    <string name="str_dashboard_title">Os Meus Quizzes</string>
-    <string name="str_fab_add_quiz">Adicionar Quiz</string>
+    <!-- activity_result.xml -->
+    <string name="label_result">Resultado Final</string>
+    <string name="btn_back">Voltar ao Início</string>
 
     <!-- Menu -->
     <string name="str_menu_exit">Sair</string>
+    <string name="str_menu_timer">Alternar Temporizador</string>
+    <string name="str_timer_on">Temporizador LIGADO</string>
+    <string name="str_timer_off">Temporizador DESLIGADO</string>
+    <string name="str_menu_language">Alternar Idioma</string>
+    <string name="str_lang_pt">Idioma: Português</string>
+    <string name="str_lang_en">Idioma: English</string>
 
-    <!-- Ecrãs de Edição -->
+    <!-- MainActivity -->
+    <string name="str_dashboard_title">Os Meus Quizzes</string>
+    <string name="str_fab_add_quiz">Adicionar Quiz</string>
+
+    <!-- Quiz Edit -->
+    <string name="str_title_new_quiz">Novo Quiz</string>
+    <string name="str_title_edit_quiz">Editar Quiz</string>
     <string name="str_hint_title">Título do Quiz</string>
     <string name="str_hint_desc">Descrição</string>
-    <string name="str_hint_cat">Categoria (ex: História)</string>
-    <string name="str_btn_save">Guardar</string>
+    <string name="str_hint_cat">Categoria (ex: História, Matemática)</string>
+    <string name="str_btn_save_quiz">Guardar Quiz</string>
+
+    <!-- Question List -->
+    <string name="str_questions_title">Perguntas</string>
+    <string name="str_btn_play">Jogar</string>
+    <string name="str_btn_history">Histórico</string>
+
+    <!-- Question Edit -->
+    <string name="str_title_new_q">Nova Pergunta</string>
+    <string name="str_title_edit_q">Editar Pergunta</string>
     <string name="str_hint_statement">Enunciado da pergunta</string>
     <string name="str_hint_opt_a">Opção A</string>
     <string name="str_hint_opt_b">Opção B</string>
     <string name="str_hint_opt_c">Opção C</string>
     <string name="str_hint_opt_d">Opção D</string>
     <string name="str_label_correct">Qual é a resposta correta?</string>
+    <string name="str_btn_save_q">Guardar Pergunta</string>
 
-    <!-- Ecrã de Jogo e Resultados -->
-    <string name="str_questions_title">Perguntas</string>
-    <string name="str_btn_play">Jogar</string>
-    <string name="str_btn_history">Histórico</string>
-    <string name="str_result_title">Resultado Final</string>
-    <string name="str_btn_back">Voltar ao Início</string>
-    <string name="label_result">Resultado</string>
-    <string name="btn_back">Voltar</string>
+    <!-- Play -->
+    <string name="str_timer_initial">15s</string>
+    <string name="str_seconds">s</string>
+    <string name="str_progress_format">Pergunta %1$d de %2$d | Score: %3$d</string>
 
-    <!-- Mensagens de Feedback (Utilizadas no Java) -->
+    <!-- Mensagens / Dialogs -->
     <string name="str_error_load">Erro ao carregar o ecrã.</string>
     <string name="str_error_empty_fields">Preenche todos os campos!</string>
     <string name="str_error_no_questions">Este quiz não tem perguntas!</string>
     <string name="str_correct">Correto! ✔</string>
     <string name="str_wrong">Errado!</string>
     <string name="str_time_up">Tempo esgotado! ⏰</string>
-    <string name="str_delete_confirm_title">Apagar</string>
-    <string name="str_delete_quiz_msg">Tens a certeza que queres apagar este quiz?</string>
+    <string name="str_quiz_saved">Quiz guardado com sucesso!</string>
+    <string name="str_q_saved">Pergunta guardada com sucesso!</string>
+    <string name="str_deleted">Apagado com sucesso!</string>
+    <string name="str_delete_quiz_msg">Tens a certeza que queres apagar este quiz?\n\nIsto apagará as perguntas e o histórico.</string>
     <string name="str_delete_q_msg">Tens a certeza que queres apagar esta pergunta?</string>
     <string name="str_yes">Sim, apagar</string>
     <string name="str_cancel">Cancelar</string>
-
-    <!-- SharedPreferences -->
-    <string name="str_menu_timer">Alternar Temporizador</string>
-    <string name="str_timer_on">Temporizador LIGADO</string>
-    <string name="str_timer_off">Temporizador DESLIGADO</string>
+    <string name="str_edit">Editar Quiz</string>
+    <string name="str_no_category">Sem categoria</string>
 </resources>

@@ -20,7 +20,7 @@
             android:layout_height="wrap_content"
             android:gravity="center_horizontal"
             android:padding="16dp"
-            android:text="Perguntas"
+            android:text="@string/str_questions_title"
             android:textSize="20sp"
             android:textStyle="bold" />
 
@@ -36,7 +36,7 @@
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/purple_200"
                 android:textColor="@color/black"
-                android:text="Jogar" />
+                android:text="@string/str_btn_play" />
 
             <Button
                 android:id="@+id/idBtnHistory"
@@ -45,7 +45,7 @@
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/purple_200"
                 android:textColor="@color/black"
-                android:text="Histórico" />
+                android:text="@string/str_btn_history" />
         </LinearLayout>
     </LinearLayout>
 

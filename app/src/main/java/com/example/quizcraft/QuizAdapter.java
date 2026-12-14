@@ -24,7 +24,7 @@ public class QuizAdapter extends ArrayAdapter<Quiz> {
         TextView tvCat = convertView.findViewById(R.id.idTvItemCategory);
 
         tvTitle.setText(q.getTitle());
-        tvCat.setText(q.getCategory().isEmpty() ? "Sem categoria" : q.getCategory());
+        tvCat.setText(q.getCategory().isEmpty() ? getContext().getString(R.string.str_no_category) : q.getCategory());
 
         return convertView;
     }
