@@ -26,6 +26,8 @@
     <string name="str_btn_history">Histórico</string>
     <string name="str_result_title">Resultado Final</string>
     <string name="str_btn_back">Voltar ao Início</string>
+    <string name="label_result">Resultado</string>
+    <string name="btn_back">Voltar</string>
 
     <!-- Mensagens de Feedback (Utilizadas no Java) -->
     <string name="str_error_load">Erro ao carregar o ecrã.</string>
