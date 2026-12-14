@@ -29,6 +29,7 @@ public class PlayActivity extends AppCompatActivity {
     ArrayList<Question> mQuestions;
     int mIndex = 0;
     int mScore = 0;
+    boolean mTimerEnabled = true;
 
     CountDownTimer mTimer;
 
@@ -85,6 +86,9 @@ public class PlayActivity extends AppCompatActivity {
         mBtnC.setOnClickListener(click);
         mBtnD.setOnClickListener(click);
 
+        android.content.SharedPreferences prefs = getSharedPreferences("QuizCraftPrefs", MODE_PRIVATE);
+        mTimerEnabled = prefs.getBoolean("timer_enabled", true);
+
         showCurrent();
     }
 
@@ -101,7 +105,14 @@ public class PlayActivity extends AppCompatActivity {
         mBtnC.setText(q.getOptionC());
         mBtnD.setText(q.getOptionD());
 
-        startTimer(); // Arranca o temporizador
+        // Timer começa se ativado
+        if (mTimerEnabled) {
+            mTvTimer.setVisibility(View.VISIBLE);
+            startTimer();
+        } else {
+            mTvTimer.setVisibility(View.GONE);
+            if (mTimer != null) mTimer.cancel();
+        }
     }
 
     void onAnswer(int chosen, View clickedButton) {

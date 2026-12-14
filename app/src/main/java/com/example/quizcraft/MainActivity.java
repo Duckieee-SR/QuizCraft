@@ -129,7 +129,7 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
-    // ---- Menu Sair (Padrão do professor) ----
+    // ---- Menu Sair ----
     @Override
     public boolean onCreateOptionsMenu(Menu menu) {
         getMenuInflater().inflate(R.menu.main_menu, menu);
@@ -142,14 +142,16 @@ public class MainActivity extends AppCompatActivity {
             actionQuit();
             return true;
         }
-        return super.onOptionsItemSelected(item);
-    }
+        if (item.getItemId() == R.id.action_toggle_timer) {
+            android.content.SharedPreferences prefs = getSharedPreferences("QuizCraftPrefs", MODE_PRIVATE);
+            boolean current = prefs.getBoolean("timer_enabled", true);
+            boolean novo = !current;
+            prefs.edit().putBoolean("timer_enabled", novo).apply();
 
-    void actionQuit() {
-        Intent i = new Intent(Intent.ACTION_MAIN);
-        i.addCategory(Intent.CATEGORY_HOME);
-        i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-        startActivity(i);
-        finish();
+            mUtil.fb(novo ? getString(R.string.str_timer_on) : getString(R.string.str_timer_off));
+            return true;
+        }
+
+        return super.onOptionsItemSelected(item);
     }
 }

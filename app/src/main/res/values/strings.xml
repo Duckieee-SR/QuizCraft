@@ -39,4 +39,9 @@
     <string name="str_delete_q_msg">Tens a certeza que queres apagar esta pergunta?</string>
     <string name="str_yes">Sim, apagar</string>
     <string name="str_cancel">Cancelar</string>
+
+    <!-- SharedPreferences -->
+    <string name="str_menu_timer">Alternar Temporizador</string>
+    <string name="str_timer_on">Temporizador LIGADO</string>
+    <string name="str_timer_off">Temporizador DESLIGADO</string>
 </resources>
